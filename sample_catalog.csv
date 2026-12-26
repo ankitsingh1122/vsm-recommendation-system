@@ -1,0 +1,9 @@
+item_id,title,category,tags,description
+1,Hands-On Machine Learning with Scikit-Learn,AI & ML,python scikit-learn ml supervised unsupervised,Practical guide to building end-to-end machine learning systems in Python.
+2,Building LLM Applications with LangChain,Generative AI,python langchain rag llm faiss vector search,Design retrieval-augmented generation and agentic LLM pipelines for production.
+3,Flask Web Development,Backend,python flask rest api web backend sql,Build scalable RESTful APIs and web services using Python and Flask.
+4,SQL for Data Analytics,Data Analytics,sql mysql postgresql analytics bi reporting,Master joins window functions aggregations and query optimization for data analysts.
+5,Natural Language Processing with Python,NLP,python nlp tfidf vector space modeling text mining,Text preprocessing TF-IDF vectorization topic modeling and classification in Python.
+6,Power BI Dashboards and DAX,Data Analytics,power bi dax star schema kpi sales insights,Create interactive business intelligence dashboards and DAX measures for executive reporting.
+7,Deep Learning Foundations,AI & ML,python neural networks deep learning optimization,Understand backpropagation regularization and neural network architectures.
+8,Designing Data-Intensive Applications,Backend,distributed systems databases indexing scalability,Architecture principles for reliable scalable and maintainable data systems.
