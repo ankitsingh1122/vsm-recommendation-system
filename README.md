@@ -10,10 +10,10 @@ Content-based recommendation engine leveraging **Vector Space Modeling (VSM)** a
 ## Tech Stack
 Python | Flask | Pandas | Scikit-learn | TF-IDF | Jupyter Notebook
 
-## Planned Project Structure
-- app.py — Flask REST API server
-- recommender.py — TF-IDF vectorization & similarity ranking
-- notebooks/ — Exploratory analysis & model prototyping
+## Project Structure
+- app.py – Flask REST API server
+- recommender.py – TF-IDF vectorization & similarity ranking
+- sample_catalog.csv – Sample item catalog dataset
 - requirements.txt
 
 ## Setup
